@@ -1,0 +1,1 @@
+document.getElementById("si").innerHTML = `Simple Interest is ${SI}`;

@@ -1,0 +1,1 @@
+document.write(`a = ${a}, b = ${b}`);

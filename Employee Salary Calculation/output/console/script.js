@@ -1,0 +1,1 @@
+console.log(`Gross Salary is ${grossSalary}`);

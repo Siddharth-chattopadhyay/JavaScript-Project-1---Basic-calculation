@@ -1,0 +1,1 @@
+alert(`Simple Interest is ${SI}`);

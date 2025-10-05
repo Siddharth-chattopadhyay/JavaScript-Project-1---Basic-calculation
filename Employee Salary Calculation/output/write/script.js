@@ -1,0 +1,1 @@
+document.write(`Gross Salary is ${grossSalary}`);

@@ -1,0 +1,1 @@
+document.write(`Simple Interest is ${SI}`);

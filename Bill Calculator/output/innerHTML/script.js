@@ -1,0 +1,1 @@
+document.getElementById("total").innerHTML = `Net Amount is ${netAmount}. You get ${discount}% Discount`;

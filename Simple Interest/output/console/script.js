@@ -1,0 +1,1 @@
+console.log(`Simple Interest is ${SI}`);

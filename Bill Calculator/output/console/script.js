@@ -1,0 +1,1 @@
+console.log(`Net Amount is ${netAmount}. You get ${discount}% Discount`);

@@ -1,0 +1,1 @@
+alert(`Gross Salary is ${grossSalary}`);

@@ -1,0 +1,1 @@
+alert(`Your marks is ${marks} and your grade is ${grade}`);

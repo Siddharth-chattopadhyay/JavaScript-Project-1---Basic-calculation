@@ -1,0 +1,1 @@
+document.getElementById("text").innerHTML = `a = ${a}, b = ${b}`;

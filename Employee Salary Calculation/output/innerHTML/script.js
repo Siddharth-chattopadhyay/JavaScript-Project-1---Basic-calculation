@@ -1,0 +1,1 @@
+document.getElementById("gross").innerHTML = `Gross Salary is ${grossSalary}`;
